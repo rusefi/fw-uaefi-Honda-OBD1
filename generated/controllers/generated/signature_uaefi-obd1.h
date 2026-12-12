@@ -3,4 +3,4 @@
 //
 
 #define SIGNATURE_HASH 1121518945
-#define TS_SIGNATURE "rusEFI main.2026.12.11.uaefi-obd1.1121518945"
+#define TS_SIGNATURE "rusEFI main.2026.12.12.uaefi-obd1.1121518945"
